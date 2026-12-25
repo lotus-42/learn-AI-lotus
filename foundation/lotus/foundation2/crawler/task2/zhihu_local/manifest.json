@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "编程话题 · 本地问答整理",
+  "version": "1.0",
+  "description": "整理当前打开的知乎编程话题问答，保存为本地 CSV。",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhihu.com/topic/19554298/top-answers*",
+        "https://www.zhihu.com/question/*"
+      ],
+      "js": [
+        "collect.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
